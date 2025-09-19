@@ -1,0 +1,39 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+table{
+    border-collapse: collapse;
+}
+
+th, td{
+    padding: 20px;
+    border: 1px #fbfbf8 solid;
+}
+
+.plavra-chave{
+    max-width: 50px;
+}
+
+.cor1,.cor2,.cor3,.cor4,.cor5,.cor6{
+    background-color: #d3d3d3;
+}
+
+.botao-plano2{
+    background-color: #f8215e ;
+    color: white;
+}
+
+button{
+    padding: 15px 15px;
+}
+
+.botao-plano1, .botao-plano3{
+    color: blueviolet;
+}
+
+.th-empresa, .th-avancar, .th-starter {
+    color: white;
+}
